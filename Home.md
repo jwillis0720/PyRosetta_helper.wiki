@@ -22,4 +22,7 @@ cd ~repos/binder/build/pybind11 && ( ( git fetch && git reset --hard 35045eeef89
 
 Binder binaries now ready at: ~repos/binder/build/llvm-4.0.0/build_4.0.0.linux.slurmmaster.release/bin/binder
 Pybind11 clone is ready at: ~repos/binder/build/pybind11/include
+
+
+python build.py -j 16 --binder /rubrycfs/home/jwillis/repos/binder/build/llvm-4.0.0/build_4.0.0.linux.slurmmaster.release/bin/binder --python-include-dir /home/ec2-user/anaconda3/envs/pyrosetta_build/include/python3.6m --python-lib /home/ec2-user/anaconda3/envs/pyrosetta_build/lib/python3.6/ --compiler gcc -p ~/repos/pyrosetta_source_build
 ```
